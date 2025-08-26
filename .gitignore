@@ -1,0 +1,14 @@
+# Visual Studio .gitignore
+.vs/
+bin/
+obj/
+Debug/
+Release/
+packages/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.log
+*.cache
+*.tmp
